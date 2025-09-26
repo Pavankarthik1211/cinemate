@@ -1,0 +1,32 @@
+3a7783b312ac7f2d87f5d74b90bde915
+
+Search:
+https://api.themoviedb.org/3/search/movie?api_key=3a7783b312ac7f2d87f5d74b90bde915&language=en-US&query=Avatar&page=1&include_adult=false
+
+Now Playing:
+https://api.themoviedb.org/3/movie/now_playing?api_key=3a7783b312ac7f2d87f5d74b90bde915&language=en-US&page=1
+
+
+Popular:
+https://api.themoviedb.org/3/discover/movie?api_key=3a7783b312ac7f2d87f5d74b90bde915&language=en-US&page=1&sort_by=popularity.desc
+
+
+Top Rated:
+https://api.themoviedb.org/3/movie/top_rated?api_key=3a7783b312ac7f2d87f5d74b90bde915&language=en-US&page=1
+
+
+Upcoming:
+https://api.themoviedb.org/3/movie/upcoming?api_key=3a7783b312ac7f2d87f5d74b90bde915&language=en-US&page=1
+
+Individual:
+https://api.themoviedb.org/3/movie/{movie_id}?api_key=3a7783b312ac7f2d87f5d74b90bde915&language=en-US
+
+
+
+
+
+
+
+
+
+
